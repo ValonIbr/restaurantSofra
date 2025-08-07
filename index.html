@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Restaurant Sofra</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="images/logo-1.png" rel="icon">
+  <link href="images/logo-1.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: NiceRestaurant
+  * Template URL: https://bootstrapmade.com/nice-restaurant-bootstrap-template/
+  * Updated: Jun 06 2025 with Bootstrap v5.3.6
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <img src="images/logo-1.png" alt="">
+        <h1 class="sitename" style="color: #da8324;">Restaurant Sofra</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Ballina</a></li>
+          <li><a href="#about">Rreth Nesh</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#book-a-table">Rezervo nje tavoline</a></li>
+
+         
+        
+          <li><a href="#contact">Kontakti</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted d-none d-sm-block" href="#book-a-table">Bej rezervimin </a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container-fluid hero-container" data-aos="fade-up">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-6 content-col">
+            <div class="content-wrapper">
+              <div class="status-badge">Rezervimi i hapur</div>
+              <h2>Shijo Çastin, Me ushqimet tona.</h2>
+              <p>Në zemër të shijes tradicionale, Restaurant Sofra ju mirëpret me specialitetin tonë më të kërkuar – pulë me sos, e gatuar me kujdes sipas recetës së vjetër shqiptare.
+                 Shije autentike, atmosferë e ngrohtë, për një përvojë që mbetet në kujtim.</p>
+
+              <div class="opening-hours" data-aos="fade-up" data-aos-delay="500">
+                <i class="bi bi-clock"></i>
+                <span>Open: 08:00 - 22:00</span>
+              </div>
+
+              <div class="btn-group">
+                <a href="#book-a-table" class="btn btn-book">Bej Rezervimin</a>
+                <a href="#menu" class="btn btn-menu">Shiko Menu</a>
+              </div>
+
+              <div class="social-links">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 swiper-col">
+            <div class="swiper hero-swiper init-swiper" data-aos="zoom-out" data-aos-delay="100">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 800,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "effect": "fade",
+                  "slidesPerView": 1,
+                  "navigation": {
+                    "nextEl": ".swiper-button-next",
+                    "prevEl": ".swiper-button-prev"
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="images/ph1.jpeg" alt="Restaurant Ambience">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="images/ph4.jpeg" alt="Signature Dish">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="images/ph21.jpeg" alt="Expert Chefs">
+                  </div>
+                  
+                </div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="about-content">
+              <h3>Udhëtimi Ynë</h3>
+              <p class="fst-italic">Në Restaurant Sofra, çdo shije ka një histori. Frymëzuar nga tradita shqiptare dhe pasioni për kuzhinën, ne krijojmë pjata që prekin kujtesën dhe shpirtin.
+Çdo recetë është një përzierje e përbërësve të freskët, përkushtimit dhe dashurisë për gatimin – një udhëtim që fillon në zemër dhe përfundon në pjatën tuaj.
+
+Gatimet tona nuk janë vetëm ushqim, por përvoja që bashkon njerëzit – një tavolinë e ngrohtë, një moment i veçantë, një kujtim i ri.
+</p>
+
+              <div class="chef-signature mt-4">
+                <div class="row align-items-center">
+                  
+                  <div class="col">
+                    <p class="chef-message mb-2">"Gatimi është gjuha me të cilën shprehim harmoninë, kreativitetin, bukurinë dhe dashurinë për jetën"</p>
+                    <p class="chef-name">Shefi Egzekutiv</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="about-image-wrapper">
+              <img src="images/ph20.jpeg" class="img-fluid main-image shadow" alt="Restaurant Interior" style="height: 30rem;">
+              <img src="images/ph23.jpeg" class="img-fluid accent-image shadow" alt="Chef Preparing Food" style="margin-bottom: 3rem; height: 25rem;" >
+              <span class="establishment-year d-flex align-items-center justify-content-center text-center ">Since. 2021</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5 pt-4 features-section">
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-award"></i>
+              </div>
+              <h4>I Vlerësuar me Çmime</h4>
+              <p>Restoranti ynë është shpërblyer për përkushtimin ndaj cilësisë, shijes dhe shërbimit të jashtëzakonshëm.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-egg-fried"></i>
+              </div>
+              <h4>Përbërës të Freskët</h4>
+              <p>Çdo pjatë përgatitet me përbërës të zgjedhur me kujdes, të freskët dhe natyralë  për një shije autentike në çdo kafshim.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-people"></i>
+              </div>
+              <h4>Ekip Profesional</h4>
+              <p>Shefat tanë të kuzhinës sjellin përvojë dhe kreativitet, duke ju ofruar gatime të përgatitura me mjeshtëri dhe pasion.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-heart"></i>
+              </div>
+              <h4>Gatuar me Dashuri</h4>
+              <p>Çdo recetë që servirim është rezultat i kujdesit dhe dashurisë për ushqimin – sepse ne besojmë se dashuria është përbërësi më i rëndësishëm.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-3">
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="200">
+            <div class="stats-container">
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="0" class="purecounter">5</span>+</span>
+                <p class="stat-label">Vite Eksperience</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="0" class="purecounter">4</span></span>
+                <p class="stat-label">Shefa Eksperte</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="0" class="purecounter">4</span></span>
+                <p class="stat-label">Cmime te fituara</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="15000" data-purecounter-duration="0" class="purecounter">15000</span>+</span>
+                <p class="stat-label">Konsumatore te lumture</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Menu</h2>
+        <p>Shijoni specialitet tona</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+         
+          <div class="menu-container isotope-container row gy-4">
+
+            <!-- Regular Menu Items -->
+            <div class="col-lg-6 isotope-item filter-starters">
+              <div class="menu-item d-flex align-items-center gap-4">
+                <img src="images/ph24.jpeg" alt="Starter" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Pule me sos </h5>
+                  <p>Pulë në salcë të shijshme tradicionale, plot aromë dhe dashuri.</p>
+                
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-starters">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph9.jpeg" alt="Starter" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Trofte </h5>
+                  <p>Troftë e freskët e pjekur në skarë, e shoqëruar me erëza natyrale dhe limon.</p>
+            
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph15.jpg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Pleskavic </h5>
+                  <p>Pleskavic e pjekur në skarë, me shije autentike ballkanike dhe teksturë të pasur.</p>
+                 
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph27.jpeg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Qofte</h5>
+                  <p>Qofte të shtëpisë të përgatitura me mish të freskët dhe erëza tradicionale shqiptare.</p>
+                
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-dessert">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph17.jpg" alt="Dessert" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>File Pule </h5>
+                  <p>File pule i pjekur lehtë në skarë ose në tigan, i shoqëruar me garniturë sipas dëshirës.</p>
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-dessert">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph25.jpeg" alt="Dessert" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Kombinime mishi</h5>
+                  <p>Një përzgjedhje e shijshme mishrash – perfekt për ata që duan të provojnë nga të gjitha.</p>
+                
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-drinks">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph18.jpg" alt="Drink" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Sallata </h5>
+                  <p>Sallata të freskëta dhe të pasura me perime të stinës – ideale për të plotësuar çdo pjatë.</p>
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-drinks">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="images/ph19.jpg" alt="Drink" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Pije alkoolike dhe jo alkoolike </h5>
+                  <p>Zgjidhni ndërmjet pijeve freskuese apo alkoolike për ta shoqëruar vaktin tuaj në mënyrë perfekte.</p>
+                 
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up">
+          <a href="#" class="download-menu">
+            <i class="bi bi-file-earmark-pdf"></i> Download Full Menu
+          </a>
+        </div>
+
+        <!-- Chef's Specials -->
+        <div class="col-12 mt-5" data-aos="fade-up">
+          <div class="specials-badge">
+            <span><i class="bi bi-award"></i> Chef's Specials</span>
+          </div>
+          <div class="specials-container">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="menu-item special-item">
+                  <div class="menu-item-img">
+                    <img src="images/ph28.jpeg" alt="Special Dish" class="img-fluid" style="height: 20rem; width: 33rem; margin-left: 3rem;">
+                   
+                  </div>
+                  <div class="menu-item-content">
+                    <h4>Pule me sos</h4>
+                    <p>Pulë në salcë të shijshme tradicionale, plot aromë dhe dashuri</p>
+            
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="menu-item special-item">
+                  <div class="menu-item-img">
+                    <img src="images/ph7.jpeg" alt="Special Dish" class="img-fluid" style="height: 20rem; width: 33rem; margin-left: 3rem;">
+                 
+                  </div>
+                  <div class="menu-item-content">
+                    <h4>Kombinime Mishi</h4>
+                    <p>Një përzgjedhje e shijshme mishrash – perfekt për ata që duan të provojnë nga të gjitha.</p>
+        
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Menu Section -->
+
+    <!-- Testimonials Section -->
+    <!--  -->
+
+   
+
+    <!-- Book A Table Section -->
+    <section id="book-a-table" class="book-a-table section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="reservation-info">
+              <div class="text-content">
+                <h3>Rezervoni tavolinen tuaj</h3>
+                <p>Na vizitoni dhe shijoni një përvojë të paharrueshme gastronomike. Rezervoni tavolinën tuaj sot dhe ne do të kujdesemi për çdo detaj që nga momenti i parë.</p>
+
+                <div class="reservation-details mt-4">
+                  <div class="detail-item">
+                    <i class="bi bi-clock"></i>
+                    <div>
+                      <h5>Opening Hours</h5>
+                      <p>E hene - E diel: 08:00  - 22:00 <br>
+                        
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                      <h5>Lokacioni</h5>
+                      <p>Egzodi 99, Xerxe<br>
+                        </p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-telephone"></i>
+                    <div>
+                      <h5>Telefononi</h5>
+                      <p>044/48 203 815</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="reservation-image">
+              <img src="images/ph22.jpeg" alt="Restaurant interior" class="img-fluid rounded">
+            </div>
+          </div>
+        </div>
+
+       
+
+      </div>
+
+    </section><!-- /Book A Table Section -->
+
+    <!-- Location Section -->
+    <section id="location" class="location section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Lokacioni</h2>
+        
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d66723.3112577429!2d20.56527701206366!3d42.34717916382264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1353bb63c32b43f3%3A0xd36767a665441df!2sRestaurant%20Sofra!5e0!3m2!1sen!2s!4v1751649775798!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="info-container">
+              <div class="section-header">
+                <h2>Na vizitoni</h2>
+          
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="info-icon">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Lokacioni yne</h3>
+                  <p>Egzodi 99, Xerxe</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="info-icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Rezervimi</h3>
+                  <p>044/48 203 815</p>
+                 
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="info-icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Hours</h3>
+                  <div class="hours-grid">
+                    <div class="day">E hene - E diel</div>
+                    <div class="time">08:00 - 22:00</div>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-wrapper" data-aos="fade-up" data-aos-delay="600">
+                <a href="#" class="btn-book">Beje Rezervimin</a>
+                <a href="#" class="btn-contact">Na kontaktoni</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Location Section -->
+
+    <!-- Events Section -->
+   
+
+    <!-- Contact Section -->
+    
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Restaurant Sofra</span>
+          </a>
+          <p>Shija që ju rikthen në shtëpi. Tek ne, çdo pjatë është një përvojë e veçantë, e gatuar me dashuri, përbërës të freskët dhe traditë shqiptare.</p>
+          <div class="social-links d-flex mt-4">
+            
+            <a href="https://www.facebook.com/share/19TfeiW3za/?mibextid=wwXIfr"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/restaurantsofra.xerxe?igsh=cWNuMGFteHZtZ2x1"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@restaurant.sofra2?_t=ZM-8ygqToMIyEK&_r=1"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Linqet</h4>
+          <ul>
+            <li><a href="#">Ballina</a></li>
+            <li><a href="#">Rreth nesh</a></li>
+            <li><a href="#">Sherbimi</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Rezervimi</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Pule me sos</a></li>
+            <li><a href="#">Kombinime mishi</a></li>
+            <li><a href="#">Trofte</a></li>
+            <li><a href="#">Pleskavice</a></li>
+            <li><a href="#">File Pule</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Na kontaktoni</h4>
+          <p>Egzodi 99, Xerxe</p>
+          
+          
+          <p class="mt-4"><strong>Phone:</strong> <span>044/48 203 815</span></p>
+          <p><strong>Email:</strong> <span>dritongashi360@gmail.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Restaurant Sofra</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">Valon Ibrahimi</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
